@@ -7,10 +7,6 @@
 
 A temperature-controlled cooling system built around the **ATmega328P microcontroller** and **LM35 temperature sensor**. The system continuously monitors ambient temperature, converts the reading to digital form via the microcontroller's ADC, displays real-time data on an LCD, and regulates a 12 V DC cooling fan using Pulse Width Modulation (PWM).
 
-Developed as part of the **ETE 320** course project in the Department of Electronics and Telecommunication Engineering (ETE), Chittagong University of Engineering and Technology (CUET).
-
----
-
 ## Key Features
 
 - **Real-Time Temperature Sensing:** Measures ambient temperature using an analog LM35 sensor read by the ATmega328P ADC.
@@ -90,38 +86,6 @@ flowchart TD
 
 ---
 
-## Getting Started
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/Tasin-6368/automatic-cooling-system-atmega328p.git](https://github.com/Tasin-6368/automatic-cooling-system-atmega328p.git)
-   cd automatic-cooling-system-atmega328p
-   ```
-2. **Assemble the circuit:** Wire the LM35 sensor, LCD display, 2N2222 transistor stage, 1N4007 flyback diode, LED, and 12 V DC fan according to `docs/circuit-diagram.png`.
-   - Confirm your pin assignments in the Arduino sketch match your physical wiring before powering the 12 V rail.
-3. **Upload the firmware:**
-   - Open your `.ino` sketch in **Arduino IDE**.
-   - Select **Board:** `Arduino Uno` (ATmega328P) and the active COM port.
-   - Click **Upload**.
-4. **Verify operation:** Observe the LCD readout and verify fan response around the configured temperature threshold.
-
----
-
-## Recommended Repository Structure
-
-```text
-.
-├── docs/
-│   ├── circuit-diagram.png
-│   ├── hardware-setup.jpg
-│   └── ETE_320_Project_Report.pdf
-├── src/
-│   └── automatic_cooling_system.ino
-└── README.md
-```
-
----
-
 ## Future Improvements
 
 - Add hysteresis around the threshold temperature to prevent rapid fan cycling near `30 °C`.
@@ -138,10 +102,3 @@ flowchart TD
 4. J. Kim, M. M. Sabry, D. Atienza, K. Vaidyanathan, and K. Gross, "Global fan speed control considering non-ideal temperature measurements in enterprise servers," in *2014 Design, Automation & Test in Europe Conference & Exhibition (DATE)*, pp. 1–6, IEEE, 2014.
 
 ---
-
-## Authors & Contact
-
-- **Md. Rezwan Shahriyar Tasin** — Department of ETE, Chittagong University of Engineering and Technology (CUET), Chattogram, Bangladesh  
-  Email: [u1908042@student.cuet.ac.bd](mailto:u1908042@student.cuet.ac.bd) · GitHub: [@Tasin-6368](https://github.com/Tasin-6368) · LinkedIn: [md-rezwan-shahriyar-tasin](https://www.linkedin.com/in/md-rezwan-shahriyar-tasin)
-- **Md. Farhad Hossain** — Department of ETE, Chittagong University of Engineering and Technology (CUET), Chattogram, Bangladesh  
-  Email: [farhad.hossain@cuet.ac.bd](mailto:farhad.hossain@cuet.ac.bd)
